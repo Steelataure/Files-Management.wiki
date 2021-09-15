@@ -9,6 +9,14 @@ Le but de l'application est de pouvoir déplacer beaucoup de fichiers vers d'aut
 
 ![Aperçu](https://github.com/Steelataure/SteelFiles-Management/blob/start/assets/Steelfiles%20apercu.PNG 'SteelFiles Management')
 
+## A venir
+
+* Ajout d'une catégorie pour les fichiers compilés (.rar, .zip etc...)
+* Ajout catégorie par nom de fichier
+* Constante continuité de l'application en arrière-plan
+* En recherche
+
+
 ## Auteur
 
 * **Alexandre Buisset** alias **Steel**
