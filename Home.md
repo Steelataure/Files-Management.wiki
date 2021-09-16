@@ -13,7 +13,6 @@ Le but de l'application est de pouvoir déplacer beaucoup de fichiers vers d'aut
 
 * Ajout d'une catégorie pour les fichiers compilés (.rar, .zip etc...)
 * Ajout catégorie par nom de fichier
-* Constante continuité de l'application en arrière-plan
 * En recherche
 
 
